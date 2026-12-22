@@ -35,7 +35,7 @@ Seguindo a idéia que SQL não é a melhor ferramenta para uma análise dinâmic
 Como o Power BI permite análises dinâmicas e visuais de forma simples, escrevendo menos código e permitindo o usuário total interação com a ferramenta, iniciei o processo de tratamento de dados por lá.
 Importei tabelas complementares como categoria, estoque e marca para enriquecer a análise. <br><br>
 
-<br><br><br>
+<br><br><br><br>
 
 ## Criação de Tabela Calendário
 <img align="right" width="400" src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/Performance%20das%20Lojas%20-%20BikeStores/Imagens/Cria%C3%A7%C3%A3o%20de%20tabela%20calend%C3%A1rio%20com%20par%C3%A2metros%20(MinDate%20e%20MaxDate).png?raw=true">
@@ -43,14 +43,14 @@ Ainda no processo de transformação dos dados, criei uma tabela calendário, qu
 A tabela calendário também serve para podermos fazer cálculos como de acumulado por período e outras demais análises. A data mínima dos pedidos das lojas era de 01/01/2009, e a data máxima de 31/12/2019. Registrei esses dois pontos (data mínima e data máxima) em dois parâmetros distintos, depois fiz a tabela completando as datas entre eles diariamente, ou seja todos os dias desde 01 de janeiro de 2009 e 31 de dezembro de 2019.
 Também criei outras colunas contendo ano, mês e nome do mês que servem para complementar os dados. <br><br>
 
-<br>
+<br><br>
 
 ## Relacionando tabelas
 <img align="left" width="500"  src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/Performance%20das%20Lojas%20-%20BikeStores/Imagens/Relacionametos.png?raw=true">
 Com todas as tabelas já importadas e tratadas, além da transformação dos dados, a etapa final antes da construção do dashboard (painel gráfico para apresentação dos dados)
 foi de relacionar cada tabela entre si para que todos os futuros cálculos que fossem feitos, tivessem de onde tirar a informação consultada. Com isso pude criar medidas que calculam o prazo médio de entrega, a quantidade de pedidos e receita bruta.
 Agora nos encaminhamos para a etapa final da análise, que é sintetizar tudo aquilo de mais relevante que foi achado em um dashboard que transmita a informação necessária com clareza e leveza.
-<br><br><br><br><br>
+<br><br><br><br><br><br><br><br>
 
 ## Dashboard Final no Power BI
 <img align="right" width="550"  src="https://github.com/TiagoBassoli/Projetos-Analise-de-Dados/blob/main/Performance%20das%20Lojas%20-%20BikeStores/Imagens/Dashboard.png?raw=true">
